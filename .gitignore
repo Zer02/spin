@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Nuxt build artifacts - NEVER commit these
+.nuxt/
+.output/
+.nitro/
+dist/
+
+# Environment variables - NEVER commit these
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
